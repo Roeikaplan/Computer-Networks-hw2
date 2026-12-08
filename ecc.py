@@ -1,7 +1,5 @@
 from functools import reduce
 import re
-import numpy as np
-from numpy.polynomial.polynomial import polydiv
 
 class ECC_FAILURE(Exception):
     def __init__(self, message: str):
